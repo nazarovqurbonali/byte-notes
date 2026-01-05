@@ -3,6 +3,24 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csharp-in-depth(fourth edition)", "csharp-in-depth(fourth edition)", "{4495154E-7B33-456F-AA53-01C72AFAECCF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "practice", "practice", "{E2F68318-6A13-4BF5-8F2D-4E04C232B536}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "console-app", "csharp-in-depth(fourth edition)\practice\console-app\console-app.csproj", "{34455D4E-FD29-4017-8640-AB09A54DB359}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "metanit-csharp", "metanit-csharp", "{5D8B1E60-AA48-4200-8F88-76FC789C8943}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "practice", "practice", "{594DFDBE-0AA2-4617-9826-ADEFB2B8A639}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "console-app", "metanit-csharp\practice\console-app\console-app.csproj", "{D4E0C25C-C67B-40A0-9C2E-857A8F59F506}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "clr-via-csharp", "clr-via-csharp", "{5AF3940C-F438-4F26-854A-F2DA2A7E5E2A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "practice", "practice", "{D5753539-41B6-45DD-B588-1BC61A9B06BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "console-app", "clr-via-csharp\practice\console-app\console-app.csproj", "{60CA7566-D34B-4F0F-835B-B569FAE4E893}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -10,5 +28,27 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34455D4E-FD29-4017-8640-AB09A54DB359}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34455D4E-FD29-4017-8640-AB09A54DB359}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34455D4E-FD29-4017-8640-AB09A54DB359}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34455D4E-FD29-4017-8640-AB09A54DB359}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4E0C25C-C67B-40A0-9C2E-857A8F59F506}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4E0C25C-C67B-40A0-9C2E-857A8F59F506}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4E0C25C-C67B-40A0-9C2E-857A8F59F506}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4E0C25C-C67B-40A0-9C2E-857A8F59F506}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60CA7566-D34B-4F0F-835B-B569FAE4E893}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60CA7566-D34B-4F0F-835B-B569FAE4E893}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60CA7566-D34B-4F0F-835B-B569FAE4E893}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60CA7566-D34B-4F0F-835B-B569FAE4E893}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E2F68318-6A13-4BF5-8F2D-4E04C232B536} = {4495154E-7B33-456F-AA53-01C72AFAECCF}
+		{34455D4E-FD29-4017-8640-AB09A54DB359} = {E2F68318-6A13-4BF5-8F2D-4E04C232B536}
+		{594DFDBE-0AA2-4617-9826-ADEFB2B8A639} = {5D8B1E60-AA48-4200-8F88-76FC789C8943}
+		{D4E0C25C-C67B-40A0-9C2E-857A8F59F506} = {594DFDBE-0AA2-4617-9826-ADEFB2B8A639}
+		{D5753539-41B6-45DD-B588-1BC61A9B06BF} = {5AF3940C-F438-4F26-854A-F2DA2A7E5E2A}
+		{60CA7566-D34B-4F0F-835B-B569FAE4E893} = {D5753539-41B6-45DD-B588-1BC61A9B06BF}
 	EndGlobalSection
 EndGlobal
